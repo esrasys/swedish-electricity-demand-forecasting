@@ -1,0 +1,61 @@
+group,method,coverage,width_pct,interval_score
+All,ols,89.81,14.97,20.2
+All,conformal,90.59,16.25,20.73
+All,conformal_s,90.31,16.04,20.63
+All,conformal_t,91.52,15.95,20.1
+All,lgbm_q,71.21,10.12,24.11
+All,cqr,92.1,17.45,21.26
+Heating season (Oct-Mar),ols,89.94,14.93,21.59
+Heating season (Oct-Mar),conformal,90.84,16.24,21.92
+Heating season (Oct-Mar),conformal_s,89.04,15.25,21.57
+Heating season (Oct-Mar),conformal_t,91.44,15.78,20.87
+Heating season (Oct-Mar),lgbm_q,66.29,9.5,28.42
+Heating season (Oct-Mar),cqr,87.31,15.7,22.21
+Rest of year (Apr-Sep),ols,89.69,15.0,18.93
+Rest of year (Apr-Sep),conformal,90.37,16.25,19.64
+Rest of year (Apr-Sep),conformal_s,91.46,16.75,19.77
+Rest of year (Apr-Sep),conformal_t,91.6,16.1,19.4
+Rest of year (Apr-Sep),lgbm_q,75.68,10.68,20.19
+Rest of year (Apr-Sep),cqr,96.45,19.05,20.4
+SE1,ols,87.27,15.64,25.45
+SE1,conformal,91.56,19.65,26.16
+SE1,conformal_s,89.7,19.01,26.26
+SE1,conformal_t,90.56,18.95,25.76
+SE1,lgbm_q,69.1,10.69,33.42
+SE1,cqr,92.13,22.52,28.89
+SE2,ols,91.56,15.61,18.12
+SE2,conformal,94.99,18.01,19.28
+SE2,conformal_s,93.99,17.26,19.03
+SE2,conformal_t,94.71,17.17,18.8
+SE2,lgbm_q,76.68,11.76,21.45
+SE2,cqr,94.85,18.73,20.77
+SE3,ols,87.84,13.02,18.16
+SE3,conformal,87.84,13.36,18.26
+SE3,conformal_s,88.56,13.41,18.09
+SE3,conformal_t,90.13,13.46,17.63
+SE3,lgbm_q,65.09,8.31,20.63
+SE3,cqr,91.13,13.84,16.82
+SE4,ols,92.56,15.59,19.06
+SE4,conformal,87.98,13.97,19.21
+SE4,conformal_s,88.98,14.47,19.11
+SE4,conformal_t,90.7,14.2,18.22
+SE4,lgbm_q,73.96,9.72,20.93
+SE4,cqr,90.27,14.72,18.57
+Coldest 20%,ols,87.14,14.83,21.23
+Coldest 20%,conformal,87.32,16.03,22.31
+Coldest 20%,conformal_s,85.18,14.92,21.68
+Coldest 20%,conformal_t,89.29,16.53,21.16
+Coldest 20%,lgbm_q,61.07,10.01,29.29
+Coldest 20%,cqr,83.39,15.42,21.95
+Middle 60%,ols,92.13,15.06,19.94
+Middle 60%,conformal,93.44,16.4,20.24
+Middle 60%,conformal_s,93.21,16.28,20.34
+Middle 60%,conformal_t,92.01,15.28,19.71
+Middle 60%,lgbm_q,72.94,9.87,23.65
+Middle 60%,cqr,93.38,17.35,21.15
+Warmest 20%,ols,85.48,14.84,19.94
+Warmest 20%,conformal,85.3,15.99,20.6
+Warmest 20%,conformal_s,86.74,16.44,20.42
+Warmest 20%,conformal_t,92.29,17.35,20.2
+Warmest 20%,lgbm_q,76.16,10.98,20.3
+Warmest 20%,cqr,96.95,19.8,20.92

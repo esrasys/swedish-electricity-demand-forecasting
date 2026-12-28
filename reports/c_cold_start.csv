@@ -1,0 +1,4 @@
+,own_history_only,lgbm_own_history,pooled_with_neighbours,lgbm_global_with_neighbours,lgbm_scaled_with_neighbours
+3 months of own history,7.577,7.835,4.673,10.94,3.732
+6 months of own history,4.712,8.413,4.182,7.501,3.67
+12 months of own history,3.541,3.568,3.817,3.767,3.258

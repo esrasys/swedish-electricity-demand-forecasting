@@ -1,0 +1,26 @@
+zone,model,MAPE,RMSE
+SE1,separate,4.467,1.643
+SE1,pooled_all,5.025,1.824
+SE1,pooled_group,4.467,1.643
+SE1,lgbm_separate,5.168,1.868
+SE1,lgbm_global,5.793,2.446
+SE2,separate,4.007,2.017
+SE2,pooled_all,4.075,2.095
+SE2,pooled_group,4.171,2.191
+SE2,lgbm_separate,4.649,2.296
+SE2,lgbm_global,4.895,2.539
+SE3,separate,3.277,9.252
+SE3,pooled_all,3.348,9.22
+SE3,pooled_group,3.257,9.164
+SE3,lgbm_separate,2.94,9.161
+SE3,lgbm_global,2.919,9.075
+SE4,separate,3.405,2.682
+SE4,pooled_all,4.16,2.988
+SE4,pooled_group,3.72,2.764
+SE4,lgbm_separate,3.114,2.777
+SE4,lgbm_global,3.431,2.976
+All zones,separate,3.789,4.989
+All zones,pooled_all,4.152,5.041
+All zones,pooled_group,3.904,4.978
+All zones,lgbm_separate,3.968,5.01
+All zones,lgbm_global,4.259,5.09

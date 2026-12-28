@@ -1,0 +1,277 @@
+mga_code,mga_name,dso_name,bidding_area,mga_type,has_data
+ALL,"Ådalen Lokal","E.ON Energidistribution AB",SE2,DISTRIBUTION,1
+AKB,"Åkersberga","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+ALM,"Ålem","Ålem Energi Elnät AB",SE4,DISTRIBUTION,0
+ALS,"Alingsås","Alingsås Energi Elnät AB",SE3,DISTRIBUTION,1
+AMS,"Almnäs","Fågelås Elnät AB",SE3,DISTRIBUTION,1
+AVD,"Älvdalen","Ellevio AB",SE3,DISTRIBUTION,1
+ALV,"Alvesta Köping","Alvesta Elnät AB",SE4,DISTRIBUTION,1
+ABB,"Älvsbybygden","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+AML,"Åmål","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+ANE,"Ånge","Härjeåns Nät AB",SE2,DISTRIBUTION,1
+AHB,"Ängelholmsbygden","Öresundskraft Elnät AB",SE4,DISTRIBUTION,1
+ARD,"Ardala","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+ANG,"Årjäng","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+ARS,"Årsunda","Årsunda Kraft-o Belysningsförening Upa",SE3,DISTRIBUTION,1
+AJB,"Arvidsjaurbygden","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+ARV,"Arvika","Arvika Elnät AB",SE3,DISTRIBUTION,1
+ASL,"Åsele","Åsele Elnät AB",SE2,DISTRIBUTION,1
+AVE,"Avesta","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+BEF,"Bengtsfors","Bengtsfors Energi Nät AB",SE3,DISTRIBUTION,1
+BRG,"Berg","Bergs tingslags elektriska AB",SE2,DISTRIBUTION,1
+BGO,"Bergslagen Östra","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+BJR,"Bjäre","Bjäre Kraft Elnät AB",SE4,DISTRIBUTION,1
+BKE,"Bjärke","Bjärke Energi Ek. För.",SE3,DISTRIBUTION,0
+BJL,"Björklinge","Upplands Energi",SE3,DISTRIBUTION,1
+BJK,"Björnekulla","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+BLE,"Blekinge","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+BDN,"Boden","Bodens Energi Nät AB",SE1,DISTRIBUTION,1
+NBL,"Bohuslän Norra","Ellevio AB",SE3,DISTRIBUTION,1
+BOO,"Boo","Boo Energi ek. för",SE3,DISTRIBUTION,0
+BRS,"Borås","Nätkraft Borås Infra AB",SE3,DISTRIBUTION,1
+BHM,"Borgholm","Borgholm Energi Elnät AB",SE4,DISTRIBUTION,1
+BRL,"Borlänge","Borlänge Energi Elnät AB",SE3,DISTRIBUTION,1
+BDL,"Brittedal","Brittedals Elnät ek för",SE4,DISTRIBUTION,1
+BMA,"Bromölla","Bromölla Energi & Vatten AB",SE4,DISTRIBUTION,1
+BYG,"Bygdeå-Robertsfors","Skellefteå Kraft Elnät AB",SE2,DISTRIBUTION,1
+CBR,"Carlfors Bruk","Carlfors Bruk AB",SE3,DISTRIBUTION,0
+DAD,"Dalsland med omnejd","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+DAP,"Dalstorp","Östra Kinds Elnät AB",SE3,DISTRIBUTION,1
+DAN,"Danderyd","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+DFS,"Degerfors","Degerfors Elnät AB",SE3,DISTRIBUTION,1
+DOF,"Domsjö Fabriksområde","Övik Energi Nät AB",SE2,DISTRIBUTION,0
+DRV,"Drefviken","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+EBN,"Edsbyn","Ellevio AB",SE2,DISTRIBUTION,1
+EKO,"Ekeröarna","Ellevio AB",SE3,DISTRIBUTION,1
+ESJ,"Eksjö","Eksjö Elnät AB",SE3,DISTRIBUTION,1
+EBA,"Emmaboda","Emmaboda Elnät AB",SE4,DISTRIBUTION,1
+EKG,"Enköping","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+ESK,"Eskilstuna","Eskilstuna Energi och Miljö Elnät AB",SE3,DISTRIBUTION,1
+FGA,"Fagersta","Västerbergslagens Elnät AB",SE3,DISTRIBUTION,1
+FBN,"Falbygden","Falbygdens Energi Nät AB",SE3,DISTRIBUTION,1
+FBG,"Falkenberg","Falkenberg Energi Elnät AB",SE4,DISTRIBUTION,0
+FLN,"Falun","Falu Elnät AB",SE3,DISTRIBUTION,1
+FLO,"Falun nordost","Falu Elnät AB",SE3,DISTRIBUTION,0
+FPD,"Filipstad","Filipstad Energinät AB",SE3,DISTRIBUTION,1
+FSB,"Finspångsbygden","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+FLE,"Flen","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+FOB,"Forsbacka","Gävle Energi Elnät AB",SE3,DISTRIBUTION,1
+FMD,"Främmestad","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+GNF,"Gagnef","Dala Energi Elnät AB",SE3,DISTRIBUTION,1
+GAM,"Gammelstilla","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+GAB,"Garpenberg","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+GVL,"Gävle","Gävle Energi Elnät AB",SE3,DISTRIBUTION,1
+GDB,"Gideåbygden","Vattenfall Eldistribution AB",SE2,DISTRIBUTION,1
+GIV,"Gislaved","Gislaved Energi Elnät AB",SE3,DISTRIBUTION,1
+GTA,"Göta","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+GBG,"Göteborg","Göteborg Energi Nät AB",SE3,DISTRIBUTION,0
+GTL,"Gotland","Gotlands Elnät AB",SE3,DISTRIBUTION,1
+GTP,"Grästorp","Grästorp Energi ek för",SE3,DISTRIBUTION,0
+GBN,"Gullspångsbygden","Ellevio AB",SE3,DISTRIBUTION,1
+HBO,"Habo","Habo Energi Kraft AB",SE3,DISTRIBUTION,1
+HLB,"Hallabro","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+HLD,"Halland","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+NHA,"Halland Norra","Ellevio AB",SE3,DISTRIBUTION,1
+HVI,"Hallstavik","Hallstaviks Elverk ek för",SE3,DISTRIBUTION,1
+HMD,"Halmstad","Halmstads Energi och Miljö Nät AB",SE4,DISTRIBUTION,1
+HAL,"Hälsingland","Ellevio AB",SE2,DISTRIBUTION,1
+HMM,"Hammarö","Ellevio AB",SE3,DISTRIBUTION,1
+HAM,"Hammarstrand","E.ON Energidistribution AB",SE2,DISTRIBUTION,1
+HJN,"Härjeån","Härjeåns Nät AB",SE2,DISTRIBUTION,1
+HSD,"Härnösand","Härnösand Elnät AB",SE2,DISTRIBUTION,1
+HRA,"Härryda","Härryda Energi AB",SE3,DISTRIBUTION,1
+HBT,"Hästberget","E.ON Energidistribution AB",SE3,DISTRIBUTION,0
+HBY,"Heby","Sala-Heby Energi Elnät AB",SE3,DISTRIBUTION,1
+HMH,"Hedemorahyttorna","Hedemora Energi AB",SE3,DISTRIBUTION,1
+HDS,"Hedesunda","Gävle Energi Elnät AB",SE3,DISTRIBUTION,1
+HBG,"Helsingborg","Öresundskraft Elnät AB",SE4,DISTRIBUTION,1
+HLJ,"Herrljunga","Herrljunga Elnät AB",SE3,DISTRIBUTION,1
+HJM,"Hjärtum","Hjärtums Elförening ek för",SE3,DISTRIBUTION,0
+HJO,"Hjo","Hjo Elnät AB",SE3,DISTRIBUTION,0
+HOF,"Hofors","Gävle Energi Elnät AB",SE3,DISTRIBUTION,1
+HOG,"Höganäs","Höganäs Energi Elnät AB",SE4,DISTRIBUTION,1
+HOR,"Höör","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+HDL,"Horndal","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+HDG,"Huddinge","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+HUV,"Huvudsta","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+ING,"Ingarö","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+JML,"Jämtlandsbygden","Jämtkraft Elnät AB",SE2,DISTRIBUTION,1
+JRA,"Järla","Nacka Energi AB",SE3,DISTRIBUTION,1
+JNK,"Jönköping","Jönköping Energi Nät AB",SE3,DISTRIBUTION,1
+JUJ,"Jukkasjärvi","Jukkasjärvi Sockens Belysningsförening",SE1,DISTRIBUTION,0
+KAB,"Kalixbygden","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+KMR,"Kalmar","Kalmar Energi Elnät AB",SE4,DISTRIBUTION,1
+KBG,"Karlsborg","Karlsborgs Elnät AB",SE3,DISTRIBUTION,0
+KHN,"Karlshamn","Karlshamn Elnät AB",SE4,DISTRIBUTION,1
+KSA,"Karlskoga","Karlskoga Elnät AB",SE3,DISTRIBUTION,1
+KKA,"Karlskrona","Affärsverken Elnät AB",SE4,DISTRIBUTION,0
+KST,"Karlstad","Karlstads Elnät AB",SE3,DISTRIBUTION,1
+KHB,"Katrineholmsbygden","Tekniska verken i Katrineholm Nät AB",SE3,DISTRIBUTION,1
+KND,"Kind","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+KKB,"Kinnekullebygden","Götene Elförening",SE3,DISTRIBUTION,1
+KLK,"Kiruna LKAB","LKAB Nät AB",SE1,DISTRIBUTION,1
+KPN,"Klippan","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+KNP,"Knäpplan","Boda Nät ekonomiska förening",SE3,DISTRIBUTION,0
+KOB,"Kopparbergsbyggden","Ellevio AB",SE3,DISTRIBUTION,1
+KRF,"Kramfors","E.ON Energidistribution AB",SE2,DISTRIBUTION,1
+KRS,"Kristianstad-Åhus","C4 Elnät AB",SE4,DISTRIBUTION,1
+KRH,"Kristinehamn","Kristinehamns Elnät AB",SE3,DISTRIBUTION,1
+KUV,"Kungälv","Kungälv Energi AB",SE3,DISTRIBUTION,1
+KBA,"Kungsbacka","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+KVM,"Kvänum","Kvänumbygdens Energi ek. för",SE3,DISTRIBUTION,1
+KVI,"Kviinge","Brittedals Elnät ek för",SE4,DISTRIBUTION,1
+LHM,"Laholm","Södra Hallands Kraft ekonomisk förening",SE4,DISTRIBUTION,1
+LKA,"Landskrona","Landskrona Energi AB",SE4,DISTRIBUTION,1
+LER,"Leksand-Rättvik","Dala Energi Elnät AB",SE3,DISTRIBUTION,1
+LRM,"Lerum","Lerum Nät AB",SE3,DISTRIBUTION,1
+LDG,"Lidingö","Ellevio AB",SE3,DISTRIBUTION,1
+LDK,"Lidköping","Lidköping Elnät AB",SE3,DISTRIBUTION,1
+LED,"Lilla Edet-Ale","Ale El Elnät AB",SE3,DISTRIBUTION,1
+LDB,"Lindesberg","Linde Energi Elnät AB",SE3,DISTRIBUTION,1
+LNK,"Linköping","Tekniska verken Linköping Nät AB",SE3,DISTRIBUTION,1
+LBY,"Ljungby","Ljungby Energinät AB",SE4,DISTRIBUTION,1
+LJD,"Ljusdal","Ljusdal Elnät AB",SE2,DISTRIBUTION,1
+LMA,"Lomma","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+LUL,"Luleå","Luleå Energi Elnät AB",SE1,DISTRIBUTION,1
+LAO,"Luleälven Övre","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+LUN,"Lund","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+LYX,"Lyckselebygden","Skellefteå Kraft Elnät AB",SE2,DISTRIBUTION,1
+LYS,"Lysekil","LEVA Nät AB",SE3,DISTRIBUTION,1
+MBT,"Malmberget LKAB","LKAB Nät AB",SE1,DISTRIBUTION,0
+MAF,"Malmfälten","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+MMO,"Malmö-Burlöv","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+MLG,"Malung","Malung-Sälens Elnät AB",SE3,DISTRIBUTION,1
+MAI,"Mariestad","VänerEnergi AB",SE3,DISTRIBUTION,0
+MSD,"Marstrand","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+MEL,"Medelpad Lokal","E.ON Energidistribution AB",SE2,DISTRIBUTION,1
+MBY,"Mjölby","Mjölby Kraftnät AB",SE3,DISTRIBUTION,1
+MDL,"Mölndal","Mölndal Energi Nät AB",SE3,DISTRIBUTION,1
+MOR,"Mora-Orsa","Ellevio AB",SE3,DISTRIBUTION,1
+MRP,"Mörarp","Öresundskraft Elnät AB",SE4,DISTRIBUTION,1
+MYN,"Myråsen","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+NKL,"Närkes Kil","Linde Energi Elnät AB",SE3,DISTRIBUTION,1
+NSO,"Nässjö","Nässjö Affärsverk Elnät AB",SE3,DISTRIBUTION,1
+NRL,"Nerike Lokal","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+NSF,"Nissafors","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+NOB,"Norberg","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+NVS,"Nordvästra Skåne","Öresundskraft Elnät AB",SE4,DISTRIBUTION,1
+NTE,"Norrtälje","Norrtälje Energi AB",SE3,DISTRIBUTION,1
+NSB,"Nossebro","Nossebroortens Energi Ekonomisk Förening",SE3,DISTRIBUTION,0
+NBR,"Nybro","Nybro Elnät AB",SE4,DISTRIBUTION,1
+NYK,"Nyköping","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+NYD,"Nyköping Landsbygd","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+NHN,"Nynäshamn","Ellevio AB",SE3,DISTRIBUTION,1
+OBO,"Ockelbo","Ellevio AB",SE2,DISTRIBUTION,0
+OCK,"Öckerö","Ellevio AB",SE3,DISTRIBUTION,1
+OLD,"Öland","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+OLS,"Olofström","Olofströms Kraft Nät AB",SE4,DISTRIBUTION,1
+OSD,"Olseröd","Olseröds Elektriska Distributionsförening",SE4,DISTRIBUTION,1
+OVK,"Örnsköldsvik","Övik Energi Nät AB",SE2,DISTRIBUTION,1
+ORT,"Orust-Tjörn","Ellevio AB",SE3,DISTRIBUTION,1
+ORV,"Orust Västra","Västra Orusts Energitjänst ek. för.",SE3,DISTRIBUTION,0
+OHN,"Oskarshamn tätort","Oskarshamn Energi Nät AB",SE4,DISTRIBUTION,1
+OFB,"Österfärnebo","Sandviken Energi Elnät AB",SE3,DISTRIBUTION,1
+OLN,"Österlen","Österlens Kraft Elnät AB",SE4,DISTRIBUTION,1
+OHM,"Östhammar","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+OGO,"Östra Götaland","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+OXD,"Oxelösund","Oxelö Energi Nät AB",SE3,DISTRIBUTION,1
+PTE,"Partille","Partille Energi Nät AB",SE3,DISTRIBUTION,1
+PIB,"Pitebygden","Pite Energi Elnät AB",SE1,DISTRIBUTION,1
+RSJ,"Ringsjö","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+ROY,"Rödeby","Rödeby Elverk ek för",SE4,DISTRIBUTION,1
+RBY,"Ronneby","Ronneby Miljöteknik Elnät AB",SE4,DISTRIBUTION,1
+RSK,"Roslagskusten","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SFE,"Säffle","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SAH,"Sala-Hyttan","Sala-Heby Energi Elnät AB",SE3,DISTRIBUTION,1
+SHT,"Sandhult-Sandared","Sandhult-Sandareds Elnät AB",SE3,DISTRIBUTION,1
+SDV,"Sandviken","Sandviken Energi Elnät AB",SE3,DISTRIBUTION,1
+STR,"Säter","Dala Energi Elnät AB",SE3,DISTRIBUTION,1
+SSJ,"Sävsjö","Njudung Sävsjö Elnät AB",SE3,DISTRIBUTION,1
+SIG,"Sigtuna","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SIH,"Simrishamn","Österlens Kraft Elnät AB",SE4,DISTRIBUTION,1
+SJB,"Sjöbo","Sjöbo Elnät AB",SE4,DISTRIBUTION,1
+SJO,"Sjogerstad","Sjogerstads Elektriska Distributionsförening",SE3,DISTRIBUTION,0
+SHD,"Sjuhärad","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SKL,"Skåne Landsbygd","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+SNM,"Skåne Mellersta","Mellersta Skånes Kraft, ek för",SE4,DISTRIBUTION,0
+SKV,"Skåne Västra Lokalnät","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+SKN,"Skånska","Skånska Energi Nät AB",SE4,DISTRIBUTION,1
+SKA,"Skara","Skara Elnät AB",SE3,DISTRIBUTION,0
+SKT,"Skellefteå","Skellefteå Kraft Elnät AB",SE1,DISTRIBUTION,1
+SKR,"Skillingaryd","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SKD,"Skövde","Skövde Energi Elnät AB",SE3,DISTRIBUTION,0
+SLD,"Skövde Landsbygd","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SKP,"Skurup","Skurups Elverk AB",SE4,DISTRIBUTION,1
+SBR,"Skyllbergs Bruk","Skyllberg Elnät AB",SE3,DISTRIBUTION,1
+SMN,"Småland Norra lokalnät","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+SMS,"Småland Södra","E.ON Energidistribution AB",SE4,DISTRIBUTION,1
+SMB,"Smedjebacken","Smedjebacken Energi Nät AB",SE3,DISTRIBUTION,1
+SHN,"Söderhamn","Söderhamn Elnät AB",SE2,DISTRIBUTION,1
+SDT,"Södertälje","Telge Elnät AB",SE3,DISTRIBUTION,1
+SOT,"Sollentuna","Sollentuna Elnät AB",SE3,DISTRIBUTION,1
+SBG,"Sölvesborg","Sölvesborgs Elnät AB",SE4,DISTRIBUTION,1
+SFP,"Staffanstorp","Staffanstorps Energi AB",SE4,DISTRIBUTION,1
+SGD,"Stenungsund","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+STH,"Stockholm","Ellevio AB",SE3,DISTRIBUTION,1
+SGS,"Strängnäs Tätort","SEVAB Nät AB",SE3,DISTRIBUTION,1
+SRF,"Sturefors","Sturefors Eldistribution AB",SE3,DISTRIBUTION,1
+SUV,"Sundsvall tätort","Sundsvall Elnät AB",SE2,DISTRIBUTION,1
+SBV,"Svalboviken","Eskilstuna Energi och Miljö Elnät AB",SE3,DISTRIBUTION,1
+SYM,"Sydmälaren","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+SBK,"Sysslebäck","Näckåns Elnät AB",SE3,DISTRIBUTION,1
+TBY,"Täby","Ellevio AB",SE3,DISTRIBUTION,1
+TIB,"Tibro","Tibro Energi AB",SE3,DISTRIBUTION,0
+THM,"Tidaholm","Tidaholms Elnät AB",SE3,DISTRIBUTION,0
+TLB,"Tillberga","Mälarenergi Elnät AB",SE3,DISTRIBUTION,0
+TRE,"Töre","Töre Energi ek för",SE1,DISTRIBUTION,1
+TBA,"Töreboda","VänerEnergi AB",SE3,DISTRIBUTION,0
+TDN,"Tornedalen","Övertorneå Energi AB",SE1,DISTRIBUTION,1
+TNN,"Tornedalen Nedre","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+TDO,"Tornedalen Övre","Vattenfall Eldistribution AB",SE1,DISTRIBUTION,1
+TOR,"Torsåker","Gävle Energi Elnät AB",SE3,DISTRIBUTION,1
+TOS,"Torsås","Kraftringen Nät AB",SE4,DISTRIBUTION,1
+TNS,"Tranås","Tranås Energi Elnät AB",SE3,DISTRIBUTION,1
+TBG,"Trelleborg","Trelleborg Elnät AB",SE4,DISTRIBUTION,1
+TRH,"Trollhättan","Trollhättan Energi Elnät AB",SE3,DISTRIBUTION,1
+TUM,"Tumba","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+TYS,"Tyngsjö-Finnmarken","Malung-Sälens Elnät AB",SE3,DISTRIBUTION,1
+TYR,"Tyresö","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+UVA,"Uddevalla","Uddevalla Energi Elnät AB",SE3,DISTRIBUTION,1
+UHN,"Ulricehamn","Ulricehamn Energi Elnät AB",SE3,DISTRIBUTION,1
+UMA,"Umeå","Umeå Energi Elnät AB",SE2,DISTRIBUTION,1
+UMD,"Umeälven Nedre","Vattenfall Eldistribution AB",SE2,DISTRIBUTION,1
+UMO,"Umeälven Övre","Vattenfall Eldistribution AB",SE2,DISTRIBUTION,1
+UPN,"Uppland Norra","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+UPO,"Uppland Östra","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+UPS,"Uppland Södra","E.ON Energidistribution AB",SE3,DISTRIBUTION,1
+UPV,"Uppland Västra","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+URM,"Upprämmen","Malung-Sälens Elnät AB",SE3,DISTRIBUTION,0
+UPP,"Uppsala","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+VGD,"Vaggeryd","Vaggeryds Elverk",SE3,DISTRIBUTION,1
+VAG,"Vagnhärad","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+VLB,"Vålberg-Segerstad","Ellevio AB",SE3,DISTRIBUTION,1
+VAB,"Vallebygden","Vallebygdens Energi ek för",SE3,DISTRIBUTION,1
+VAT,"Vallentuna","Ellevio AB",SE3,DISTRIBUTION,1
+VNB,"Vansbro","Ellevio AB",SE3,DISTRIBUTION,1
+VAR,"Vara","Vara Energi ek.för",SE3,DISTRIBUTION,0
+VBG,"Varberg","Varberg Energi Elnät AB",SE3,DISTRIBUTION,1
+VBN,"Varbergsorten Norra","Varbergsortens Elnät AB",SE3,DISTRIBUTION,1
+VBS,"Varbergsorten Södra","Varbergsortens Elnät AB",SE3,DISTRIBUTION,1
+VMD,"Värmdö","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+VAL,"Värmland","Ellevio AB",SE3,DISTRIBUTION,1
+VMO,"Värnamo","Värnamo Elnät AB",SE4,DISTRIBUTION,1
+VAD,"Västanhede","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+VBL,"Västerbergslagen","Västerbergslagens Elnät AB",SE3,DISTRIBUTION,1
+VBK,"Västerbykil","Sala-Heby Energi Elnät AB",SE3,DISTRIBUTION,1
+VVI,"Västervik","Västerviks Kraft Elnät AB",SE3,DISTRIBUTION,1
+VLS,"Västmanland Södra","Mälarenergi Elnät AB",SE3,DISTRIBUTION,0
+VAN,"Vätterbygden","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+VXO,"Växjö","Växjö Energi Elnät AB",SE4,DISTRIBUTION,1
+VDM,"Vedum","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+VTL,"Vetlanda","Njudung Vetlanda Elnät AB",SE3,DISTRIBUTION,1
+VGF,"Viggafors","Näckåns Elnät AB",SE3,DISTRIBUTION,1
+VMA,"Vilhelmina","Vattenfall Eldistribution AB",SE2,DISTRIBUTION,1
+VBY,"Vimmerby","Vimmerby Energi Nät AB",SE3,DISTRIBUTION,1
+VDN,"Vindeln","Skellefteå Kraft Elnät AB",SE2,DISTRIBUTION,1
+VIG,"Vingåkersbygden","Vattenfall Eldistribution AB",SE3,DISTRIBUTION,1
+YST,"Ystad","Ystad Elnät AB",SE4,DISTRIBUTION,1

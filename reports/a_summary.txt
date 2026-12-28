@@ -1,0 +1,59 @@
+Model selection (log monthly demand, year fixed effects)
+zone              model  params      AIC    R2  F_vs_full  p_vs_full
+ SE1 Month means (full)      11 -412.064 0.952        NaN        NaN
+ SE1        Fourier K=1       2 -395.825 0.936      3.622      0.001
+ SE1        Fourier K=2       4 -409.184 0.945      2.123      0.048
+ SE1        Fourier K=3       6 -411.206 0.948      1.862      0.108
+ SE1        Fourier K=4       8 -412.867 0.950      1.449      0.234
+ SE1        Fourier K=5      10 -412.662 0.952      1.153      0.286
+ SE2 Month means (full)      11 -408.662 0.966        NaN        NaN
+ SE2        Fourier K=1       2 -416.070 0.963      1.008      0.440
+ SE2        Fourier K=2       4 -413.969 0.964      1.054      0.399
+ SE2        Fourier K=3       6 -411.705 0.964      1.172      0.329
+ SE2        Fourier K=4       8 -412.104 0.965      0.705      0.552
+ SE2        Fourier K=5      10 -410.645 0.966      0.014      0.907
+ SE3 Month means (full)      11 -431.357 0.973        NaN        NaN
+ SE3        Fourier K=1       2 -421.651 0.966      2.845      0.005
+ SE3        Fourier K=2       4 -420.996 0.967      3.168      0.005
+ SE3        Fourier K=3       6 -419.102 0.967      4.014      0.002
+ SE3        Fourier K=4       8 -426.153 0.970      3.206      0.027
+ SE3        Fourier K=5      10 -430.399 0.972      2.449      0.121
+ SE4 Month means (full)      11 -400.347 0.967        NaN        NaN
+ SE4        Fourier K=1       2 -395.099 0.960      2.340      0.020
+ SE4        Fourier K=2       4 -396.408 0.962      2.267      0.035
+ SE4        Fourier K=3       6 -394.262 0.962      2.822      0.020
+ SE4        Fourier K=4       8 -398.377 0.965      2.249      0.088
+ SE4        Fourier K=5      10 -401.659 0.967      0.564      0.455
+
+Chosen number of harmonics
+zone  K_by_F_test        best_by_AIC
+ SE1            3        Fourier K=4
+ SE2            1        Fourier K=1
+ SE3            5 Month means (full)
+ SE4            4        Fourier K=5
+
+Poolability, all zones share one seasonal shape (K=3): F=8.89, df=18.0, p=1.11e-16
+Pairwise poolability
+   pair       F      p
+SE1-SE2 13.4823 0.0000
+SE1-SE3 19.0431 0.0000
+SE1-SE4 18.1219 0.0000
+SE2-SE3  1.3212 0.2493
+SE2-SE4  1.2657 0.2748
+SE3-SE4  0.4027 0.8767
+
+Seasonal profile, % vs yearly mean
+zone    SE1   SE2   SE3   SE4
+month                        
+1      20.0  25.6  25.1  26.6
+2      19.3  24.6  25.6  26.6
+3       8.9  12.8  15.2  16.0
+4      -1.4  -0.4   1.3   0.6
+5     -13.6 -12.5 -11.3 -12.3
+6     -18.3 -20.4 -19.2 -20.0
+7     -18.5 -24.5 -28.6 -27.6
+8     -11.4 -20.4 -20.4 -20.0
+9      -8.2 -12.6 -13.0 -13.9
+10     -0.6  -0.7  -0.7  -1.6
+11     12.5  15.2  13.9  14.0
+12     17.9  21.9  20.7  20.5

@@ -1,0 +1,21 @@
+zone,model,MAPE,RMSE,n
+SE1,naive_364,7.046,2.729,699
+SE1,fourier,5.763,2.262,699
+SE1,fourier_temp,4.305,1.624,699
+SE1,lightgbm,4.522,1.755,699
+SE2,naive_364,6.6,3.64,699
+SE2,fourier,5.139,2.905,699
+SE2,fourier_temp,3.589,1.848,699
+SE2,lightgbm,3.815,1.949,699
+SE3,naive_364,5.58,18.884,699
+SE3,fourier,5.327,16.576,699
+SE3,fourier_temp,3.405,9.539,699
+SE3,lightgbm,2.899,8.726,699
+SE4,naive_364,5.926,5.649,696
+SE4,fourier,5.325,4.777,699
+SE4,fourier_temp,3.456,2.676,699
+SE4,lightgbm,3.22,2.88,699
+All zones,naive_364,6.289,10.118,2793
+All zones,fourier,5.388,8.82,2796
+All zones,fourier_temp,3.689,5.104,2796
+All zones,lightgbm,3.614,4.778,2796
