@@ -287,3 +287,8 @@ python src/study1_profile_clustering.py  # Study 1: grid-area profile clustering
 ```
 
 Esra Ugurca, PhD (Statistics) · [LinkedIn](https://linkedin.com/in/f-esra-ugurca-60588938) · [GitHub](https://github.com/esrasys)
+
+## Contributors
+
+- **Esra Ugurca:** research question, statistical method (from my MSc and PhD theses), interpretation and responsibility for the results
+- **Claude (Anthropic, AI assistant):** help with code, analysis and documentation
