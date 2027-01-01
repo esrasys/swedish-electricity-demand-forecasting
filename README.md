@@ -290,5 +290,4 @@ Esra Ugurca, PhD (Statistics) · [LinkedIn](https://linkedin.com/in/f-esra-ugurc
 
 ## Contributors
 
-- **Esra Ugurca:** research question, statistical method (from my MSc and PhD theses), interpretation and responsibility for the results
-- **Claude (Anthropic, AI assistant):** help with code, analysis and documentation
+Esra Ugurca · Claude
